@@ -4,6 +4,7 @@ import { Product } from "../../components/products";
 import { Reviews } from "../../components/reviews";
 
 export default function ProductDetailPage() {
+  console.log("Hello")
   return (
     <div>
       <h1>Product detail page</h1>
